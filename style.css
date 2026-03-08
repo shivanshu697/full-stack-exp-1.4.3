@@ -1,0 +1,26 @@
+body{
+font-family: Arial;
+background:#f2f2f2;
+}
+
+.container{
+display:grid;
+grid-template-columns: repeat(5,60px);
+gap:10px;
+justify-content:center;
+margin-top:30px;
+}
+
+.seat{
+height:50px;
+background:green;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.booked{
+background:red;
+cursor:not-allowed;
+}
